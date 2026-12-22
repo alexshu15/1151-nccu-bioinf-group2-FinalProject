@@ -33,7 +33,7 @@ The downstream analysis (steps 6 to 9 below) is in `notebooks/03_analysis.ipynb`
 idea by Noble WS (2009) [A Quick Guide to Organizing Computational Biology Projects.](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424) PLoS Comput Biol 5(7): e1000424.
 
 ### docs
-* Presentation: `1151_bioinformatics_FP_group2.pdf`
+* Presentation: `1151_bioinformatics_FP_group2.pptx`
 * Software user guide: `software_user_guide.md` (setup, commands, settings, troubleshooting)
 
 ### data
