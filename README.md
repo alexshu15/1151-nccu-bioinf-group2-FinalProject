@@ -157,5 +157,3 @@ Contact matrices (`.mcool`), BAM and SRA files are too large for GitHub and are 
 * **Related publications:**
   * Szabo Q *et al.* (2018). TADs are 3D structural units of higher-order chromosome organization in *Drosophila*. *Sci Adv* 4: eaar8082.
   * Sexton T *et al.* (2012). Three-dimensional folding and functional organization principles of the *Drosophila* genome. *Cell* 148: 458–472.
-  * modENCODE Consortium *et al.* (2010). Identification of functional elements and regulatory circuits by *Drosophila* modENCODE. *Science* 330: 1787–1797.
-  * Noble WS (2009). A quick guide to organizing computational biology projects. *PLoS Comput Biol* 5: e1000424.
