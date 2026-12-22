@@ -1,11 +1,12 @@
-# 1151-nccu-bioinf-group2-FinalProject
 # Reproducing *Drosophila* Hi-C from raw reads: Szabo et al. 2018
 
 We reproduce the Hi-C part of Szabo Q. *et al.* (2018) *TADs are 3D structural units of higher-order chromosome organization in Drosophila*. Science Advances 4: eaar8082. We start from the raw sequencing reads in GEO, build our own contact maps, and check the paper's Hi-C results one by one.
 
 ### Members
-* 許書銜, 115753136
 * [name], [student ID]
+* [name], [student ID]
+* [name], [student ID]
+* ...
 
 ### Demo
 The pipeline runs on the course JupyterLab server (Ubuntu 24.04, 5 CPUs). The scripts expect one project folder, `~/group2-Hi-C`, so first copy the files there:
@@ -33,7 +34,7 @@ The downstream analysis (steps 6 to 9 below) is in `notebooks/03_analysis.ipynb`
 idea by Noble WS (2009) [A Quick Guide to Organizing Computational Biology Projects.](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424) PLoS Comput Biol 5(7): e1000424.
 
 ### docs
-* Presentation: `1151_bioinformatics_FP_group2.pptx`
+* Presentation: `1151_bioinformatics_FP_group2.pdf`
 * Software user guide: `software_user_guide.md` (setup, commands, settings, troubleshooting)
 
 ### data
@@ -113,7 +114,7 @@ Result 5, the paper's main Hi-C result, holds in both *ph505* replicates:
 
 As an extra check, we also looked inside domains: *ph505* shows no consistent change there. A drop appears only in replicate 1 (the one with 18% single-end spots), and the two *ph505* replicates differ more from each other (Red +0.280) than from WT. The paper does not report a change inside domains either.
 
-Not reproduced: the paper's second embryo Hi-C dataset (Schuettengruber *et al.*, not in GSE99107), and all microscopy and polymer modelling.
+Not reproduced: the microscopy and polymer modelling parts of the paper.
 
 #### Any improvement or change in our pipeline?
 
@@ -139,8 +140,9 @@ Files in this folder, all made by `03_analysis.ipynb` (except the MultiQC report
 | `figures/intra_domain_replicates.png` | contacts inside domains, per replicate |
 | `figures/fig5G.png` | Fig 5G: WT and *ph505* side by side |
 | `tads/*_ins20kb_domains.bed` | our final domains (insulation, 20 kb window) for the three samples |
-| `tads/*_ins5kb_domains.bed`, `tads/*_10kb_domains.bed` | domains from the top-5% rule and from hicFindTADs, for comparison |
-| `qc/multiqc_report.html` | MultiQC report (FastQC and hicBuildMatrix) |
+| `tads/*_ins5kb_domains.bed` | domains from the top-5% rule (S2R+ and male), for comparison |
+| `tads/*_10kb_domains.bed`, `*_10kb_boundaries.bed`, `*_10kb_boundaries.gff`, `*_10kb_score.bedgraph`, `*_10kb_tad_score.bm` | hicFindTADs output (10 kb): domains, borders and scores, for comparison |
+| `qc/multiqc/multiqc_report.html` | MultiQC report (FastQC and hicBuildMatrix) |
 
 Contact matrices (`.mcool`), BAM and SRA files are too large for GitHub and are not uploaded.
 
