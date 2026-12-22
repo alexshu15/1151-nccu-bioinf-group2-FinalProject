@@ -149,10 +149,12 @@ Contact matrices (`.mcool`), BAM and SRA files are too large for GitHub and are 
 ## References
 * **Packages:**
   * Langmead B, Salzberg SL (2012). Fast gapped-read alignment with Bowtie 2. *Nat Methods* 9: 357–359.
+  * Danecek P *et al.* (2021). Twelve years of SAMtools and BCFtools. *GigaScience* 10: giab008.
   * Wolff J *et al.* (2020). Galaxy HiCExplorer 3: a web server for reproducible Hi-C, capture Hi-C and single-cell Hi-C data analysis, quality control and visualization. *Nucleic Acids Res* 48: W177–W184.
   * Abdennur N, Mirny LA (2020). Cooler: scalable storage for Hi-C data and other genomically labeled arrays. *Bioinformatics* 36: 311–316.
   * Open2C *et al.* (2024). Cooltools: enabling high-resolution Hi-C analysis in Python. *PLoS Comput Biol* 20: e1012067.
   * Imakaev M *et al.* (2012). Iterative correction of Hi-C data reveals hallmarks of chromosome organization. *Nat Methods* 9: 999–1003.
+  * Andrews S (2010). FastQC: a quality control tool for high throughput sequence data. Babraham Bioinformatics.
   * Ewels P *et al.* (2016). MultiQC: summarize analysis results for multiple tools and samples in a single report. *Bioinformatics* 32: 3047–3048.
 * **Related publications:**
   * Szabo Q *et al.* (2018). TADs are 3D structural units of higher-order chromosome organization in *Drosophila*. *Sci Adv* 4: eaar8082.
