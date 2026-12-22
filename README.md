@@ -3,10 +3,8 @@
 We reproduce the Hi-C part of Szabo Q. *et al.* (2018) *TADs are 3D structural units of higher-order chromosome organization in Drosophila*. Science Advances 4: eaar8082. We start from the raw sequencing reads in GEO, build our own contact maps, and check the paper's Hi-C results one by one.
 
 ### Members
-* [name], [student ID]
-* [name], [student ID]
-* [name], [student ID]
-* ...
+* 許書銜, 115753136
+* 楊詠軒, 113306065
 
 ### Demo
 The pipeline runs on the course JupyterLab server (Ubuntu 24.04, 5 CPUs). The scripts expect one project folder, `~/group2-Hi-C`, so first download this repository and copy the files there:
